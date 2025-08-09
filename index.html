@@ -1,0 +1,76 @@
+<!--
+  Seun Tiling — Personalized Lagos Portfolio Website
+  This version includes Lagos-focused copy, placeholder tiling images, and ready-to-use CTAs.
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seun Tiling — Lagos Professional Tiler & Flooring Specialist</title>
+  <meta name="description" content="Lagos-based professional tiler offering premium floor and wall tiling, mosaics, and repairs. View portfolio and get a free quote.">
+  <meta property="og:title" content="Seun Tiling — Lagos Tiler & Flooring Specialist">
+  <meta property="og:description" content="Premium tiling and flooring services in Lagos, Nigeria.">
+  <meta property="og:image" content="tiling-sample1.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.png">
+  <style>body{font-family:Arial,sans-serif;margin:0;padding:0;color:#222;background:#fff}header,section,footer{max-width:1100px;margin:auto;padding:1rem}header{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#fff;box-shadow:0 2px 5px rgba(0,0,0,0.05)}nav a{margin-left:1rem;text-decoration:none;color:#222;font-weight:bold}nav a.cta{background:#0A8A2A;color:#fff;padding:.5rem .8rem;border-radius:5px}h1,h2,h3{color:#0A8A2A}p{line-height:1.6}.hero{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:center}@media(max-width:800px){.hero{grid-template-columns:1fr}}.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.5rem}.gallery img{width:100%;border-radius:8px;cursor:pointer}.card{background:#fff;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.05);padding:1rem}.services{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.5rem}.footer{text-align:center;color:#777;margin-top:2rem}.whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:.8rem 1rem;border-radius:50px;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.15);font-weight:bold}
+  </style>
+</head>
+<body>
+<header>
+  <div><strong>Seun Tiling</strong></div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact" class="cta">Get a Quote</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Premium Tiling & Flooring in Lagos</h1>
+    <p>We bring precision, style, and durability to every tiling project. From residential to commercial spaces, we deliver results that stand out and stand the test of time.</p>
+    <a href="#portfolio" class="cta" style="background:#0A8A2A;color:#fff;padding:.6rem 1rem;border-radius:5px;text-decoration:none">View Work</a>
+  </div>
+  <img src="https://source.unsplash.com/600x400/?tiles,floor" alt="Lagos tiling work" style="border-radius:8px">
+</section>
+
+<section id="services">
+  <h2>Services</h2>
+  <div class="services">
+    <div class="card"><h3>Floor Tiling</h3><p>Porcelain, ceramic, marble, granite — expertly laid with perfect alignment and finish.</p></div>
+    <div class="card"><h3>Wall Tiling</h3><p>Bathrooms, kitchens, and decorative wall accents to elevate your space.</p></div>
+    <div class="card"><h3>Repairs & Regrouting</h3><p>Restore your tiles to a like-new condition with professional repairs and grout refresh.</p></div>
+    <div class="card"><h3>Custom Mosaics</h3><p>Unique, artistic designs tailored for homes, hotels, and businesses in Lagos.</p></div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  <div class="gallery">
+    <img src="https://source.unsplash.com/800x600/?tile,marble" alt="Marble tiling project">
+    <img src="https://source.unsplash.com/800x600/?bathroom,tiles" alt="Bathroom wall tiles">
+    <img src="https://source.unsplash.com/800x600/?kitchen,tiles" alt="Kitchen backsplash">
+    <img src="https://source.unsplash.com/800x600/?mosaic,tiles" alt="Custom mosaic work">
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact & Quotes</h2>
+  <div class="card">
+    <p><strong>Call / WhatsApp:</strong> <a href="https://wa.me/2348012345678">+234 801 234 5678</a></p>
+    <p><strong>Email:</strong> <a href="mailto:seun@example.com">seun@example.com</a></p>
+    <p>Based in Lagos — available for projects across Mainland & Island.</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© <span id="year"></span> Seun Tiling — Built by Plae Creative Studio</p>
+</footer>
+
+<a href="https://wa.me/2348012345678" class="whatsapp-float">Chat on WhatsApp</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
